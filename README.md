@@ -1,8 +1,7 @@
 # WiCo-PG
 M. Sun, L. Bai, Z.Huang, X. Cai, X. Cheng, and J. Wu, “WiCo-PG: Wireless Channel Foundation Model for Pathloss Map Generation via Synesthesia of Machines,” IEEE Transactions on Network Science and Engineering, accepted, 2026. 
 
-<img width="2363" height="820" alt="fig4_v2_00" src="https://github.com/user-attachments/assets/9e3d6f5a-241e-4d39-852b-a869908cc4f0" />
-
+[model_v4.pdf](https://github.com/user-attachments/files/36482866/model_v4.pdf)
 
 
 ## Dependencies and Installation
