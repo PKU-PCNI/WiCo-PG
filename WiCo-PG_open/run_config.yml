@@ -1,0 +1,67 @@
+experts: 8
+seed: 42
+device: cuda:0
+test_data_root: /data1/smr_data/WiCo_data
+test_samples:
+  70-1.6: 366
+  70-15: 366
+  70-28: 366
+checkpoint_dir: experiments/expert_count_run_200epochs/experts_8_seed_42/checkpoints/70-sub6-15-28-expert
+config:
+  architecture:
+    vqgan_RGB:
+      img_channels: 3
+      img_size: 128
+      latent_channels: 512
+      latent_size: 16
+      intermediate_channels:
+      - 128
+      - 128
+      - 256
+      - 256
+      - 512
+      num_residual_blocks_encoder: 2
+      num_residual_blocks_decoder: 3
+      dropout: 0.0
+      attention_resolution:
+      - 16
+      num_codebook_vectors: 2048
+    vqgan_RGB_D:
+      img_channels: 4
+      img_size: 128
+      latent_channels: 512
+      latent_size: 16
+      intermediate_channels:
+      - 128
+      - 256
+      - 512
+      num_residual_blocks_encoder: 2
+      num_residual_blocks_decoder: 3
+      dropout: 0.0
+      attention_resolution:
+      - 16
+      num_codebook_vectors: 2048
+    vqgan_pl:
+      img_channels: 1
+      img_size: 128
+      latent_channels: 512
+      latent_size: 16
+      intermediate_channels:
+      - 128
+      - 128
+      - 256
+      - 256
+      - 512
+      num_residual_blocks_encoder: 2
+      num_residual_blocks_decoder: 3
+      dropout: 0.0
+      attention_resolution:
+      - 16
+      num_codebook_vectors: 2048
+    transformer:
+      sos_token: 0
+      pkeep: 0.5
+      block_size: 512
+      n_layer: 8
+      n_head: 16
+      n_embd: 32
